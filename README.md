@@ -39,8 +39,8 @@ Built with best practices for scalability, clean architecture, and testability â
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Mahmoud72E/task-management-api.git
-cd task-management-api
+git clone https://github.com/Mahmoud72E/SoftxpertTaskManagement.git
+cd SoftxpertTaskManagement
 ```
 
 ### 2. Install dependencies
